@@ -1,3 +1,28 @@
 * high speed of working (generation of keys / addresses / signatures, signature validation)
 * no additional files in the project folder
 * requiring additional steps to install and configure the extension
+
+### Dependencies
+
+For ubuntu 14.x 16.x 18.x follow these steps:
+
+First of all you need to install php repository with php 7.x :
+
+1) Install add-apt-repository scripts and add repo
+```shell
+sudo apt-get install -y python-software-properties
+sudo add-apt-repository -y ppa:ondrej/php
+sudo apt-get update -y
+```
+
+2) Install php-7.2 with needed mondules
+```shell
+sudo apt-get install php7.2-cli php7.2-curl php7.2-dev php7.2-gmp
+```
+
+4) Install `mhcrypto` extension 
+
+	a) For more details about installing `ext-mhcrypto`, please see [https://github.com/metahashorg/php-mhcrypto](https://github.com/metahashorg/php-mhcrypto).
+	b) In the file `crypt_example.php`, set the value of the constant `MHCRYPTO` to `true`.
+
+5) Create the folder `data` and set Read and Write permissions (unix chmod 0777)
