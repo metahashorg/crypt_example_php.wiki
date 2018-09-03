@@ -1,2 +1,50 @@
 * simple installation
 * additional files in the project folder
+
+### Dependencies
+
+For ubuntu 14.x 16.x 18.x follow these steps:
+
+First of all you need to install php repository with php 7.x :
+
+1) Install add-apt-repository scripts and add repo
+```shell
+sudo apt-get install -y python-software-properties
+sudo add-apt-repository -y ppa:ondrej/php
+sudo apt-get update -y
+```
+
+2) Install php-7.2 with needed mondules
+```shell
+sudo apt-get install php7.2-cli php7.2-curl php7.2-dev php7.2-gmp
+```
+
+3) Install `mdanter/ecc` library
+
+	a) Install composer
+	```shell
+	sudo apt-get install composer
+	```
+	b) Install mdanter/ecc with composer
+	```shell
+	composer require mdanter/ecc:0.5.0
+	```
+
+	Sample output:
+	```shell
+	Using version 0.5.0 for mdanter/ecc
+	./composer.json has been created
+	Loading composer repositories with package information
+	Updating dependencies (including require-dev)
+	  - Installing fgrosse/phpasn1 (2.0.1)
+	    Downloading: 100%
+
+	  - Installing mdanter/ecc (v0.5.0)
+	    Downloading: 100%
+
+	fgrosse/phpasn1 suggests installing php-curl (For loading OID information from the web if they have not bee defined statically)
+
+	mdander/ecc will be install in vendor/ folder in current directory
+	```
+
+4) Create the folder `data` and set Read and Write permissions (unix chmod 0777)
