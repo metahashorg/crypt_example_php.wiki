@@ -19,7 +19,7 @@ sudo apt-get update -y
 sudo apt-get install php7.2-cli php7.2-curl php7.2-dev php7.2-gmp
 ```
 
-3) Install `mdanter/ecc` library
+3) Оpen the folder with `crypt_example.php` and install `mdanter/ecc` library
 
 	a) Install composer
 	```shell
