@@ -42,14 +42,18 @@ cd ~/crypt_example_php/
 5) Install `mdanter/ecc` library
 
 	a) Install composer
+
         For ubuntu 14.x
+
 	```shell
-	curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
-	```
+	curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer```
+
         For ubuntu 16.x 18.x
+
 	```shell
 	sudo apt-get install composer
 	```
+
 	b) Install mdanter/ecc with composer
 	```shell
 	composer require mdanter/ecc:0.5.0
