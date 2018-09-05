@@ -10,7 +10,7 @@ First of all you need to install php repository with php 7.x :
 1) Install add-apt-repository scripts and add repo
 ```shell
 sudo apt-get update
-sudo apt-get install -y python-software-properties
+sudo apt-get install -y python-software-properties software-properties-common
 sudo add-apt-repository -y ppa:ondrej/php
 sudo apt-get update -y
 ```
