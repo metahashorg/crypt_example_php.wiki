@@ -46,7 +46,8 @@ cd ~/crypt_example_php/
         For ubuntu 14.x
 
 	```shell
-	curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer```
+	curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
+        ```
 
         For ubuntu 16.x 18.x
 
