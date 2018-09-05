@@ -28,7 +28,7 @@ sudo apt-get install php7.2-cli php7.2-curl php7.2-dev php7.2-gmp
 cd ~
 sudo mkdir crypt_example_php
 sudo chmod 0777 crypt_example_php/
-git clone git@github.com:metahashorg/crypt_example_php.git crypt_example_php/
+git clone https://github.com/metahashorg/crypt_example_php.git crypt_example_php/
 ```
 4) Open the created folder and follow the steps below.
 
