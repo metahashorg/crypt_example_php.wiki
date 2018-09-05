@@ -43,7 +43,7 @@ cd ~/crypt_example_php/
 
 	a) Install composer
 	```shell
-	sudo apt-get install composer
+	curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
 	```
 	b) Install mdanter/ecc with composer
 	```shell
