@@ -9,6 +9,7 @@ First of all you need to install php repository with php 7.x :
 
 1) Install add-apt-repository scripts and add repo
 ```shell
+sudo apt-get update
 sudo apt-get install -y python-software-properties
 sudo add-apt-repository -y ppa:ondrej/php
 sudo apt-get update -y
@@ -19,7 +20,26 @@ sudo apt-get update -y
 sudo apt-get install php7.2-cli php7.2-curl php7.2-dev php7.2-gmp
 ```
 
-3) Оpen the folder with `crypt_example.php` and install `mdanter/ecc` library
+3) Create a folder and unpack or clone this repository.
+
+**For example (using git)**
+
+```shall
+cd ~
+sudo mkdir crypt_example_php
+sudo chmod 0777 crypt_example_php/
+git clone git@github.com:metahashorg/crypt_example_php.git crypt_example_php/
+```
+
+4) Open the created folder and follow the steps below.
+
+**For example**
+
+```shall
+cd ~/crypt_example_php/
+```
+
+3) Install `mdanter/ecc` library
 
 	a) Install composer
 	```shell
@@ -48,3 +68,10 @@ sudo apt-get install php7.2-cli php7.2-curl php7.2-dev php7.2-gmp
 	```
 
 4) Create the folder `data` and set Read and Write permissions (unix chmod 0777)
+
+**For example**
+
+```shell
+sudo mkdir data
+sudo chmod 0777 data/
+```
