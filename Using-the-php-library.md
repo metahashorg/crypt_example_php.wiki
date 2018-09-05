@@ -41,7 +41,7 @@ cd ~/crypt_example_php/
 
 5) Install `mdanter/ecc` library
 
-	a) Install composer
+a) Install composer
 
 For ubuntu 14.x
 
@@ -55,27 +55,27 @@ For ubuntu 16.x 18.x
 sudo apt-get install composer
 ```
 
-	b) Install mdanter/ecc with composer
-	```shell
-	composer require mdanter/ecc:0.5.0
-	```
+b) Install mdanter/ecc with composer
+```shell
+composer require mdanter/ecc:0.5.0
+```
 
-	Sample output:
-	```shell
-	Using version 0.5.0 for mdanter/ecc
-	./composer.json has been created
-	Loading composer repositories with package information
-	Updating dependencies (including require-dev)
-	  - Installing fgrosse/phpasn1 (2.0.1)
-	    Downloading: 100%
+Sample output:
+```shell
+Using version 0.5.0 for mdanter/ecc
+./composer.json has been created
+Loading composer repositories with package information
+Updating dependencies (including require-dev)
+  - Installing fgrosse/phpasn1 (2.0.1)
+    Downloading: 100%
 
-	  - Installing mdanter/ecc (v0.5.0)
-	    Downloading: 100%
+  - Installing mdanter/ecc (v0.5.0)
+    Downloading: 100%
 
-	fgrosse/phpasn1 suggests installing php-curl (For loading OID information from the web if they have not bee defined statically)
+fgrosse/phpasn1 suggests installing php-curl (For loading OID information from the web if they have not bee defined statically)
 
-	mdander/ecc will be install in vendor/ folder in current directory
-	```
+mdander/ecc will be install in vendor/ folder in current directory
+```
 
 6) Create the folder `data` and set Read and Write permissions (unix chmod 0777)
 
