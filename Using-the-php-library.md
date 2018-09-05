@@ -39,7 +39,7 @@ git clone git@github.com:metahashorg/crypt_example_php.git crypt_example_php/
 cd ~/crypt_example_php/
 ```
 
-3) Install `mdanter/ecc` library
+5) Install `mdanter/ecc` library
 
 	a) Install composer
 	```shell
@@ -67,7 +67,7 @@ cd ~/crypt_example_php/
 	mdander/ecc will be install in vendor/ folder in current directory
 	```
 
-4) Create the folder `data` and set Read and Write permissions (unix chmod 0777)
+6) Create the folder `data` and set Read and Write permissions (unix chmod 0777)
 
 **For example**
 
