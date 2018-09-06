@@ -1,7 +1,6 @@
 All methods are present in `crypt_example.php`.
 
 The script works with the following networks:
-* `test` Test network with the ability to create an address with a balance
 * `dev` Test network
 * `main` main network
 
