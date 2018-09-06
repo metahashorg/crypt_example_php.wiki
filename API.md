@@ -21,7 +21,7 @@ Params:
 
 Example:
 ```shell
-php crypt_example.php method=fetch-balance net=test address=0x003d3b27f544d1dc03d6802e6379fdcfc25e0b73272b62496b
+php crypt_example.php method=fetch-balance net=dev address=0x003d3b27f544d1dc03d6802e6379fdcfc25e0b73272b62496b
 ```
 #### fetch-history
 Get history for MH address
@@ -32,7 +32,7 @@ Params:
 
 Example:
 ```shell
-php crypt_example.php method=fetch-history net=test address=0x003d3b27f544d1dc03d6802e6379fdcfc25e0b73272b62496b
+php crypt_example.php method=fetch-history net=dev address=0x003d3b27f544d1dc03d6802e6379fdcfc25e0b73272b62496b
 ```
 
 #### get-tx
@@ -44,7 +44,7 @@ Params:
 
 Example:
 ```shell
-php crypt_example.php method=get-tx net=test hash=ee0e11b793ff5a5b0d6954f0da4964ceb53f9887480e9a5e42608830ed401963
+php crypt_example.php method=get-tx net=dev hash=ee0e11b793ff5a5b0d6954f0da4964ceb53f9887480e9a5e42608830ed401963
 ```
 
 #### send-tx
@@ -58,5 +58,5 @@ Params:
 
 Example:
 ```shell
-php crypt_example.php method=send-tx net=test address=0x003d3b27f544d1dc03d6802e6379fdcfc25e0b73272b62496b to=0x00525d3f6326549b8974ef669f8fced6153109ba60d52d547d value=1000 
+php crypt_example.php method=send-tx net=dev address=0x003d3b27f544d1dc03d6802e6379fdcfc25e0b73272b62496b to=0x00525d3f6326549b8974ef669f8fced6153109ba60d52d547d value=1000 
 ```
