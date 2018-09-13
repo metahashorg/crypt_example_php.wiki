@@ -55,6 +55,7 @@ Params:
 - address - MH address (from created addresses)
 - to - MH address
 - value
+- data (custom data)
 
 Example:
 ```shell
