@@ -1,7 +1,8 @@
 All methods are present in `crypt_example.php`.
 
 The script works with the following networks:
-* `dev` Test network
+* `test` Test network
+* `dev` Development test network
 * `main` main network
 
 #### generate
