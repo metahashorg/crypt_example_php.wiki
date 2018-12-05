@@ -27,7 +27,7 @@ sudo apt-get install php7.2-cli php7.2-curl php7.2-dev php7.2-gmp
 ```shall
 cd ~
 mkdir crypt_example_php
-chmod 0755 crypt_example_php/
+chmod 0777 crypt_example_php/
 git clone https://github.com/metahashorg/crypt_example_php.git crypt_example_php/
 ```
 
@@ -83,5 +83,5 @@ mdander/ecc will be install in vendor/ folder in current directory
 
 ```shell
 mkdir data
-chmod 0755 data/
+chmod 0777 data/
 ```
