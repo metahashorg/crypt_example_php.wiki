@@ -45,6 +45,12 @@ For more details about installing `ext-mhcrypto`, please see [https://github.com
 
 In the file `crypt_example.php`, set the value of the constant `MHCRYPTO` to `true`.
 
+**For example**
+
+```shell
+sudo nano crypt_example.php
+```
+
 7) Create the folder `data` and set Read and Write permissions (unix chmod 0777)
 
 **For example**
