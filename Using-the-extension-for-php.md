@@ -39,7 +39,7 @@ cd ~/crypt_example_php/
 ```
 5) Install `mhcrypto` extension 
 
-For more details about installing `ext-mhcrypto`, please see [https://github.com/metahashorg/php-mhcrypto](https://github.com/metahashorg/php-mhcrypto).
+You need to [build](https://github.com/metahashorg/php-mhcrypto#build-extension) and [load](https://github.com/metahashorg/php-mhcrypto#load-extension) extension `mhcrypto`.
 
 6) Change `crypt_example.php`
 
