@@ -59,9 +59,9 @@ b) Install mdanter/ecc with composer
 ```shell
 composer require mdanter/ecc:0.5.0
 ```
-**Note:** if you receive error like "The zip extension and unzip command are both missing, skipping." you need to install unzip:
+**Note:** if you receive error like "The zip extension and unzip command are both missing, skipping." you need to install zip/unzip:
 ```shell
-apt install unzip
+sudo apt install zip unzip
 ```
 
 Sample output:
