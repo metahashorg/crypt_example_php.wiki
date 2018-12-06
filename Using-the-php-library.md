@@ -10,10 +10,10 @@ First of all you need to install php repository with php 7.x :
 1) Install add-apt-repository scripts and add repo
 ```shell
 sudo apt-get update
-for i in python-software-properties software-properties-common; do sudo sudo  apt-get -y install $i; done
 sudo add-apt-repository -y ppa:ondrej/php
 sudo apt-get update -y
 ```
+Depends on your ubuntu version you should install python-software-properties (`sudo apt -y install python-software-properties`) or software-properties-common package (`sudo apt -y install software-properties-common`).
 
 2) Install php-7.2 with needed mondules
 ```shell
@@ -58,6 +58,10 @@ sudo apt-get install composer
 b) Install mdanter/ecc with composer
 ```shell
 composer require mdanter/ecc:0.5.0
+```
+**Note:** if you receive error like "The zip extension and unzip command are both missing, skipping." you need to install unzip:
+```shell
+apt install unzip
 ```
 
 Sample output:
